@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-house="gryffindor">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nandini Choudhary · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<canvas id="sparkles" aria-hidden="true"></canvas>
+<div id="wand" aria-hidden="true"></div>
+
+<!-- INTRO: letter + sorting -->
+<section id="intro">
+  <div id="stage1">
+    <p class="hint">An owl has delivered a letter for you.</p>
+    <button id="seal" aria-label="Break the wax seal">N</button>
+    <p class="hint small">Click the seal</p>
+  </div>
+  <div id="stage2" hidden>
+    <div class="letter">
+      <h2>Dear Visitor,</h2>
+      <p>You are cordially invited to explore the portfolio of <b>Nandini Choudhary</b>, B.Tech CSE student at KIIT.</p>
+      <p>Before you enter, the Sorting Hat asks: <i>which house calls to you?</i></p>
+      <div class="houses">
+        <button data-h="gryffindor">🦁 Gryffindor</button>
+        <button data-h="slytherin">🐍 Slytherin</button>
+        <button data-h="ravenclaw">🦅 Ravenclaw</button>
+        <button data-h="hufflepuff">🦡 Hufflepuff</button>
+      </div>
+      <button id="random" class="link">Let the hat decide</button>
+    </div>
+  </div>
+</section>
+
+<nav id="nav">
+  <a href="#home">Home</a><a href="#skills">Spells</a><a href="#work">Experience</a>
+  <a href="#education">Education</a><a href="#vault">Vault</a><a href="#contact">Owl Post</a>
+  <button id="lumos" aria-pressed="false">🪄 Nox</button>
+</nav>
+<div id="progress"></div>
+
+<main>
+  <header id="home" class="hero">
+    <div class="candles" aria-hidden="true"></div>
+    <p class="kicker" id="houseLine">Gryffindor · Class of 2029</p>
+    <h1>Nandini<br>Choudhary</h1>
+    <p class="type"><span id="typed"></span><i class="caret"></i></p>
+    <div class="stats">
+      <div><b data-count="8.3" data-dec="1">0</b><span>CGPA</span></div>
+      <div><b>2029</b><span>Graduating batch</span></div>
+      <div><b>3</b><span>Societies joined</span></div>
+    </div>
+    <div class="cta"><a class="btn" href="#contact">Send an owl</a><a class="btn ghost" href="#work">See my journey</a></div>
+  </header>
+
+  <section id="skills" class="sec">
+    <h2>Spellbook</h2><p class="sub">Hover a spell card to cast it.</p>
+    <div class="grid skills">
+      <article class="card tilt"><span class="ico">☕</span><h3>Java</h3><p>Object-oriented charm work.</p></article>
+      <article class="card tilt"><span class="ico">⚙️</span><h3>C / C++</h3><p>Close to the metal, like old magic.</p></article>
+      <article class="card tilt"><span class="ico">🌐</span><h3>Full Stack Development</h3><p>From front-end enchantments to back-end wards.</p></article>
+      <article class="card tilt"><span class="ico">🐍</span><h3>Python</h3><p>Quick, readable, and surprisingly fluent in Parseltongue.</p></article>
+      <article class="card tilt"><span class="ico">🧩</span><h3>DSA &amp; Algorithms</h3><p>Puzzles, patterns, and clever shortcuts.</p></article>
+    </div>
+  </section>
+
+  <section id="work" class="sec">
+    <h2>Projects &amp; Experience</h2><p class="sub">Click a card to open its scroll.</p>
+    <div class="grid work">
+      <article class="scroll tilt" tabindex="0">
+        <h3>Marketing Executive</h3><em>FED KIIT</em><small>March 2026 – Present</small>
+        <div class="more"><p>Part of the Federation of Entrepreneurship Development at KIIT, working on marketing and outreach.</p></div>
+      </article>
+      <article class="scroll tilt" tabindex="0">
+        <h3>General Volunteer</h3><em>NSS · Project Dhara</em><small>September 2026 – Present</small>
+        <div class="more"><p>Volunteering with the National Service Scheme on its society project, Dhara.</p></div>
+      </article>
+      <article class="scroll tilt" tabindex="0">
+        <h3>Technical Executive</h3><em>Coding Ninjas Club</em><small>September 2026 – Present</small>
+        <div class="more"><p>Supporting the technical domain of the Coding Ninjas club.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <section id="education" class="sec">
+    <h2>Hogwarts Years</h2><p class="sub">The path so far.</p>
+    <ol class="timeline">
+      <li><small>July 2025 – March 2029</small><h3>B.Tech, Computer Science &amp; Engineering</h3><p>School of Computer Engineering, KIIT DU, Bhubaneswar<br><b>CGPA 8.3</b></p></li>
+      <li><small>Class XII</small><h3>Gayatri Shiksha Niketan</h3><p>Jamshedpur, Jharkhand<br><b>77%</b></p></li>
+      <li><small>Class X</small><h3>St. Francis de Sales School</h3><p>Seraikella, Jharkhand<br><b>87%</b></p></li>
+    </ol>
+  </section>
+
+  <section id="vault" class="sec">
+    <h2>Certificates &amp; Achievements</h2>
+    <div class="vault"><div class="door">🗝️</div><p>This vault is still sealed. Trophies will appear here soon.</p></div>
+  </section>
+
+  <section id="contact" class="sec">
+    <h2>Owl Post</h2>
+    <p class="sub">Open to internships and jobs. Send word and an owl will fly back.</p>
+    <div class="grid contact">
+      <button class="card copy" data-copy="nandinichoudhary561@gmail.com">✉️<h3>Email</h3><p>nandinichoudhary561@gmail.com</p><small>Click to copy</small></button>
+      <button class="card copy" data-copy="6207431034">📞<h3>Phone</h3><p>6207431034</p><small>Click to copy</small></button>
+      <a class="card" target="_blank" rel="noopener" href="https://www.linkedin.com/in/nandini-choudhary-923339373?utm_source=share_via&utm_content=profile&utm_medium=member_android">💼<h3>LinkedIn</h3><p>Nandini Choudhary</p></a>
+      <a class="card" target="_blank" rel="noopener" href="https://github.com/nandini561-hue/Portfolio_Nandini">🐙<h3>GitHub</h3><p>nandini561-hue</p></a>
+      <a class="card" target="_blank" rel="noopener" href="https://leetcode.com/u/nandini_tech14/">🧠<h3>LeetCode</h3><p>nandini_tech14</p></a>
+    </div>
+  </section>
+</main>
+<footer>Mischief managed. © 2026 Nandini Choudhary · a fan-made, unofficial magical theme</footer>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
